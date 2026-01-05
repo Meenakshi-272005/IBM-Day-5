@@ -63,7 +63,7 @@ body {
 
 .task-input:focus {
   border-color: #66ea85;
-  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  box-shadow: 0 0 0 3px hsla(56, 86%, 53%, 0.1);
 }
 
 .task-input::placeholder {
@@ -73,7 +73,7 @@ body {
 .add-btn {
   padding: 15px 25px;
   background: linear-gradient(135deg, #68ea66 0%, #1cc53b 100%);
-  color: white;
+  color: hsl(155, 53%, 56%);
   border: none;
   border-radius: 12px;
   font-size: 16px;
